@@ -1,0 +1,22 @@
+{
+  "KPackageStructure": "KWin/WindowSwitcher",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Email": "michelklaasen0@gmail.com",
+        "Name": "Michel Klaasen"
+      },
+      {
+        "Email": "hello@saf1.me",
+        "Name": "Safwan Usaid Lubdhak"
+      }
+    ],
+    "Description": "Alt Tab Wheel — single-ring circular Alt+Tab switcher for KDE Plasma",
+    "Icon": "preferences-system-windows",
+    "Id": "alttabwheel",
+    "License": "GPL-3.0-only",
+    "Name": "Alt Tab Wheel",
+    "Version": "1.0",
+    "Website": "https://github.com/michelklaasen/alt-tab-wheel"
+  }
+}

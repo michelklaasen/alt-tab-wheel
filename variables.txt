@@ -1,0 +1,81 @@
+// ALT TAB WHEEL CONFIGURATION
+// Keep "var <name> = <value>;" syntax and "//" for comments.
+
+
+// BACKGROUND
+
+// Hex color of the main circle background and the center circle.
+var background_color = "#121212";
+// Opacity of the main circle background (0.0 = transparent, 1.0 = solid).
+var background_opacity = 1.0;
+// Extra border width in pixels extending the background disc past the thumbnails (0 = disabled).
+var background_outline = 0;
+
+
+// TEXT
+
+// Font size in points (pt) for the window/program title.
+var font_size_title = 16;
+// Font size in points (pt) for the secondary caption line below the title.
+var font_size_caption = 11;
+// Vertical spacing in pixels between the title and the caption line underneath.
+var font_spacing = 3;
+
+
+// POSITION
+
+// Where the switcher opens: true = centered on the screen, false = centered around the mouse cursor (may extend off-screen).
+var center_on_screen = true;
+
+
+// SIZE
+
+// Fixed radius of the inner center circle in KDE grid units (1 grid unit is ~18 pixels at default scaling).
+var inner_circle_size = 8.5;
+// Base radial thickness of the outer thumbnail ring in KDE grid units.
+var outer_ring_size = 15;
+// How the outer ring is sized: "grow" scales with the number of open windows, "static" keeps outer_ring_size fixed.
+var size_mode = "grow";
+// Minimum outer ring size multiplier (used at 1 open window) when size_mode is "grow".
+var grow_minimum_size = 0.65;
+// Maximum outer ring size multiplier cap when size_mode is "grow". Automatically fits so expanded thumbnails stay inside the screen.
+var grow_maximum_size = 2.00;
+// Amount added to the outer ring size multiplier for each additional open window when size_mode is "grow".
+var grow_amount = 0.07;
+// Outward scale multiplier applied to the currently selected window thumbnail (e.g. 1.15 = expands 15% outward).
+var selected_thumbnail_scale = 1.15;
+
+
+// COLORING
+
+// Color the outline of the selected thumbnail and the center pointer using the selected application's icon color (true or false).
+var selected_outline_icon_color = true;
+// Default color for the selected thumbnail outline and center pointer when selected_outline_icon_color is false ("system" = Plasma accent color, or hex like "#ffffff").
+var selected_outline_default_color = "system";
+// Optional per-application hex color overrides using program names (caption or window class, case-insensitive, e.g. "artcraft" or "kitty").
+// Applies to inner glow, selected thumbnail outline, and center pointer. Leave empty {} to extract colors automatically from each icon.
+var application_glow_presets = {
+  "artcraft": "#4E7BFB",
+  "antigravity": "#FFFFFF",
+  "notion": "#FFFFFF",
+  "spotify": "#39870E",
+  "kitty": "#999999",
+  "kate": "#1aa3b2"
+};
+// Inner circle glow style: "ring" (glows inward from rim), "ball" (glowing orb behind text), or "disabled".
+var glow_style = "ball";
+// Enable or disable smooth cursor-following morph and wobble animations on the inner glow (true or false).
+var glow_animations = true;
+// Speed of the glow cursor-following animation (0.0 = does not move, 0.25 = ~1.5s glide, 1.0 = tracks mouse in real time).
+var glow_animation_speed = 0.4;
+// Intensity/opacity of the glow (0.0 = invisible, 1.0 = full strength).
+var glow_opacity = 0.15;
+// How far the glow stretches (for "ring": 0.0-1.0 inward from rim; for "ball": 0.0-2.0 outward from center, clipped to inner circle).
+var glow_size = 2.0;
+
+
+// ANIMATIONS
+
+// Animation when closing a window (right-click or Alt+W): "pop" (shoots outward and fades), "squish" (crops inward), or "off".
+var closing_animation = "pop";
+
